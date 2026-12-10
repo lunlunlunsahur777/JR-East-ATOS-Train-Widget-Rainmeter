@@ -22,6 +22,3 @@ Open `JREast_Board.ini` and edit the `[Variables]` section at the top to customi
 - Line theme & LED accent colors
 - Service badge labels, platform text, and marquee messages
 - Marquee scroll speed and bilingual switch timing
-
-## License
-MIT
